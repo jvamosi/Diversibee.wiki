@@ -1,0 +1,3 @@
+On this page, we'll describe the effects that determine how profitable a tile of blueberry crop is each turn. If you'd like to add a new effect, open an issue to discuss it, send a pull request once it's been agreed on and implemented, and add a description to this page once that pull request has been accepted.
+
+ - **Base pollination:** crops are more profitable when they are well-pollinated. A crop tile yields $1 for every bee living in an adjacent forest tile, every turn. Governing function: `basicProfits`.
